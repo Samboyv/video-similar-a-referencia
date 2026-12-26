@@ -1,0 +1,17 @@
+{
+"voices":{"D":"AMBVcbDUrtlxvHXHb36e","X":"iV6xDQ4wcM3ZcXDx30GB","R":"WOY6pnQ1WCg0mrOZ54lM","S":"XgzC6sja29Hfrswp9tbu","A":"aYQAm4rWuigkeuRA5i92"},
+"pitch":{"D":1.5,"X":3,"R":4.5,"S":1,"A":0},
+"clips":[
+ {"id":"c01","titulo":"El gancho: la pulsera","lines":[[3.2,"D","[shocked, quietly, voice breaking] Esta pulsera… es de Ximena."],[8.3,"R","[nervous, too quick] ¿Cuál pulsera, carnal?"]]},
+ {"id":"c02","titulo":"Una semana antes: el anillo","lines":[[3.3,"D","[proud, happy] Mira, carnal. Se lo voy a dar a Ximena."],[9.3,"R","[uneasy] Es muy afortunada… de verdad."]]},
+ {"id":"c03","titulo":"La llamada","lines":[[4.5,"R","[nervous, rushing] Ahorita vengo, carnal. Es mi mamá."],[9.8,"D","[dreamy, softly] Ya merito, mi amor."]]},
+ {"id":"c04","titulo":"La estética","lines":[[8.3,"S","[teasing] ¿Y esa sonrisota, Xime?"],[11.3,"X","[quickly, nervous] No, nada. Es Diego."]]},
+ {"id":"c05","titulo":"El secreto de Ximena","lines":[[3.0,"X","[whispers] Hoy no puedo… Diego me va a ver."],[9.0,"X","[whispers, sweetly] Mañana, ¿sí? Te lo prometo."]]},
+ {"id":"c06","titulo":"La abuelita","lines":[[2.5,"A","[worried, tender] Mijo, esa niña anda muy rara."],[7.5,"D","[innocent] Ay, abue. Ximena me quiere."],[11.5,"A","[sighs] Ojalá, mijo… ojalá."]]},
+ {"id":"c07","titulo":"La plaza: ¿y tu pulsera?","lines":[[3.0,"D","[sweetly] ¿Y tu pulsera, mi amor?"],[8.0,"X","[freezes, hesitant] Se… se me perdió."]]},
+ {"id":"c08","titulo":"Llega Rodrigo","lines":[[2.5,"R","[charming] ¿Qué onda, pareja?"],[6.5,"D","[happy] ¡Llegaste justo, carnal!"]]},
+ {"id":"c09","titulo":"La mirada","lines":[[6.0,"X","[whispers] Aquí no."],[10.0,"R","[whispers] Al rato te marco."]]},
+ {"id":"c10","titulo":"La noche: súbete","lines":[[3.0,"R","[friendly] Súbete, carnal. Te llevo."],[8.0,"D","[grateful] Gracias, Güero. Eres mi hermano."]]},
+ {"id":"c11","titulo":"La verdad en la troca","lines":[[3.0,"D","[hurt, firm] La que yo le regalé, Güero."],[9.0,"R","[guilty, slowly] Carnal… te lo puedo explicar."]]},
+ {"id":"c12","titulo":"Final: la llamada","lines":[[6.0,"D","[heartbroken, quietly] ¿Por qué te está marcando mi novia?"]]}
+]}
